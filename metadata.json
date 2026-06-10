@@ -1,0 +1,6 @@
+{
+  "name": "Co-op Quest Log",
+  "description": "เเอบพลิเคชัน บันทึกการปฏิบัติงานรายวันสไตล์เกม (Gamified Diary) สะสม XP ปลดล็อคความสำเร็จ เเละสรุปเล่มรายงานสำหรับนักศึกษาสหกิจศึกษา",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
